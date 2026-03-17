@@ -1,0 +1,11 @@
+# PowerShell
+*.ps1xml
+
+# IDE
+.vs/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+Desktop.ini
