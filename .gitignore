@@ -6,6 +6,10 @@
 *.suo
 *.user
 
+# Kiro internal config (not documentation)
+.kiro/specs/*/.config.kiro
+.kiro/settings/
+
 # OS
 Thumbs.db
 Desktop.ini
